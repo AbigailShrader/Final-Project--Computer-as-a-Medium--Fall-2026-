@@ -28,4 +28,4 @@ This README file will consist of all team members' names, a link to a playthroug
     As a team, we decided that we will not continue working on this specific project, but we may use it as
 	a base for other personal projects in the future!
 
-PLAYTHROUGH VIDEO LINK: 
+PLAYTHROUGH VIDEO LINK: https://drive.google.com/file/d/1H4HIj6rx1_sIOEOu0x3sMhC_QJ2BFffW/view
