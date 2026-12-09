@@ -8,7 +8,7 @@ This README file will consist of all team members' names, a link to a playthroug
 1. Team Members: Abigail Shrader, Alexander Life, Kiera Hunter
 
 2. Team Roles:
-	- Alex Life worked on the minor mod as a whole.
+	- Alex Life worked on the minor mod as a whole. (Sprint mechanic bound to left shift button)
 	- Abigail Shrader and Kiera Hunter worked on scripting the major mod in a Discord call together. (Our other Game Dev Major friend Nia was moral support in call.)
 	- Kiera was the lead for sprite creation and implementation.
 	- Abigail was decided to handle the repository, alongside bringing the laptop to campus on the day of the final presentation.
